@@ -1,0 +1,8 @@
+{
+  "name": "board-pack",
+  "private": true,
+  "description": "A 6-slide pack that updates itself",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}

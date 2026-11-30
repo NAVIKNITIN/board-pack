@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Board Pack — A 6-slide pack that updates itself</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <p class="kicker">Governance</p>
+    <h1>Board Pack</h1>
+    <p class="tagline">A 6-slide pack that updates itself</p>
+  </header>
+  <main>
+    <section class="hero">
+      <p>SME boards still get 80-page PDFs the night before.</p>
+      <label>Pin this week’s cash slide</label>
+      <form id="go">
+        <input id="note" placeholder="Type or pick a sample…" autocomplete="off" />
+        <button type="submit">Do it</button>
+      </form>
+      <div class="samples"><button class="chip" data-sample="Cash 42d">Cash 42d</button><button class="chip" data-sample="Hire yes">Hire yes</button><button class="chip" data-sample="Dissent: pricing">Dissent: pricing</button></div>
+    </section>
+    <section>
+      <h2>In this starter</h2>
+      <ul><li>Auto slides</li><li>Decisions</li><li>Dissent log</li></ul>
+    </section>
+    <section>
+      <h2>Activity</h2>
+      <ol id="log"></ol>
+    </section>
+  </main>
+  <footer>
+    <a href="../../CATALOG.md">All 2026 apps</a>
+    · local demo, data stays in this browser
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
